@@ -10,3 +10,4 @@ wheels/
 .venv
 
 coco_cityscapes1/
+checkpoints/
